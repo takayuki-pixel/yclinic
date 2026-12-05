@@ -1,0 +1,12 @@
+{
+  "name": "My Health Assets（デモ）",
+  "short_name": "Health Assets",
+  "description": "yLifeStyle Clinic 体験型プロトタイプ。架空データのみを使用したデモです。",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#F7F6F1",
+  "theme_color": "#173F35",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
